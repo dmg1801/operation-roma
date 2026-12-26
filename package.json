@@ -1,0 +1,27 @@
+{
+  "name": "operation-roma",
+  "version": "0.1.0",
+  "description": "Operation Roma: The Eternal Mission. A cinematic spy adventure for the browser.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "check": "tsc --noEmit && node scripts/check-content.mjs",
+    "build": "npm run check && vite build && node scripts/validate-build.mjs",
+    "preview": "vite preview",
+    "test:e2e": "node scripts/playthrough.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/jost": "^6.0.0",
+    "@fontsource/marcellus": "^6.0.0",
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

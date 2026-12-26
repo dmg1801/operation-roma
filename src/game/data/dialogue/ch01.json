@@ -1,0 +1,1200 @@
+{
+ "meet": [
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.meet.01"
+  },
+  {
+   "s": "D",
+   "m": "smirk",
+   "k": "dlg.meet.02"
+  },
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.meet.03"
+  },
+  {
+   "s": "D",
+   "m": "smile",
+   "k": "dlg.meet.04"
+  },
+  {
+   "s": "G",
+   "m": "smirk",
+   "k": "dlg.meet.05"
+  },
+  {
+   "s": "D",
+   "m": "neutral",
+   "k": "dlg.meet.06"
+  },
+  {
+   "s": "G",
+   "m": "serious",
+   "k": "dlg.meet.07"
+  },
+  {
+   "s": "D",
+   "m": "neutral",
+   "k": "dlg.meet.08"
+  },
+  {
+   "s": "G",
+   "m": "serious",
+   "k": "dlg.meet.09"
+  },
+  {
+   "do": "phone"
+  },
+  {
+   "s": "C",
+   "m": "neutral",
+   "k": "dlg.meet.10"
+  },
+  {
+   "s": "D",
+   "m": "smile",
+   "k": "dlg.meet.11"
+  },
+  {
+   "s": "C",
+   "m": "neutral",
+   "k": "dlg.meet.12"
+  },
+  {
+   "s": "D",
+   "m": "smirk",
+   "k": "dlg.meet.13"
+  },
+  {
+   "s": "C",
+   "m": "serious",
+   "k": "dlg.meet.14"
+  },
+  {
+   "s": "C",
+   "m": "serious",
+   "k": "dlg.meet.15"
+  },
+  {
+   "s": "D",
+   "m": "neutral",
+   "k": "dlg.meet.16"
+  },
+  {
+   "s": "C",
+   "m": "neutral",
+   "k": "dlg.meet.17"
+  },
+  {
+   "s": "D",
+   "m": "neutral",
+   "k": "dlg.meet.18"
+  },
+  {
+   "s": "C",
+   "m": "serious",
+   "k": "dlg.meet.19"
+  },
+  {
+   "do": "hangup"
+  },
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.meet.20"
+  },
+  {
+   "s": "D",
+   "m": "smirk",
+   "k": "dlg.meet.21"
+  },
+  {
+   "choice": [
+    {
+     "k": "dlg.meet.22",
+     "rel": 1,
+     "then": [
+      {
+       "s": "G",
+       "m": "soft",
+       "k": "dlg.meet.23"
+      }
+     ]
+    },
+    {
+     "k": "dlg.meet.24",
+     "rel": 0,
+     "then": [
+      {
+       "s": "G",
+       "m": "smirk",
+       "k": "dlg.meet.25"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.meet.26"
+  }
+ ],
+ "waiter": [
+  {
+   "s": "N",
+   "m": "neutral",
+   "k": "dlg.waiter.01"
+  },
+  {
+   "s": "D",
+   "m": "neutral",
+   "k": "dlg.waiter.02"
+  },
+  {
+   "s": "N",
+   "m": "laugh",
+   "k": "dlg.waiter.03"
+  },
+  {
+   "s": "N",
+   "m": "neutral",
+   "k": "dlg.waiter.04"
+  },
+  {
+   "s": "N",
+   "m": "laugh",
+   "k": "dlg.waiter.05"
+  },
+  {
+   "s": "D",
+   "m": "smile",
+   "k": "dlg.waiter.06"
+  },
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.waiter.07"
+  },
+  {
+   "s": "N",
+   "m": "neutral",
+   "k": "dlg.waiter.08"
+  },
+  {
+   "s": "G",
+   "m": "serious",
+   "k": "dlg.waiter.09"
+  },
+  {
+   "s": "N",
+   "m": "neutral",
+   "k": "dlg.waiter.10"
+  }
+ ],
+ "waiter2": [
+  {
+   "s": "N",
+   "m": "neutral",
+   "k": "dlg.waiter2.01"
+  }
+ ],
+ "waiter3": [
+  {
+   "s": "N",
+   "m": "laugh",
+   "k": "dlg.waiter3.01"
+  }
+ ],
+ "ace": [
+  {
+   "s": "D",
+   "m": "neutral",
+   "k": "dlg.ace.01"
+  },
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.ace.02"
+  },
+  {
+   "s": "D",
+   "m": "smile",
+   "k": "dlg.ace.03"
+  },
+  {
+   "do": "item disc"
+  },
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.ace.04"
+  },
+  {
+   "s": "D",
+   "m": "serious",
+   "k": "dlg.ace.05"
+  },
+  {
+   "do": "item note"
+  },
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.ace.06"
+  },
+  {
+   "s": "D",
+   "m": "neutral",
+   "k": "dlg.ace.07"
+  },
+  {
+   "s": "G",
+   "m": "smirk",
+   "k": "dlg.ace.08"
+  }
+ ],
+ "abundance": [
+  {
+   "s": "D",
+   "m": "neutral",
+   "k": "dlg.abundance.01"
+  },
+  {
+   "s": "G",
+   "m": "smile",
+   "k": "dlg.abundance.02"
+  },
+  {
+   "s": "D",
+   "m": "smirk",
+   "k": "dlg.abundance.03"
+  }
+ ],
+ "oceanus": [
+  {
+   "s": "D",
+   "m": "neutral",
+   "k": "dlg.oceanus.01"
+  },
+  {
+   "s": "G",
+   "m": "smirk",
+   "k": "dlg.oceanus.02"
+  },
+  {
+   "s": "D",
+   "m": "smile",
+   "k": "dlg.oceanus.03"
+  },
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.oceanus.04"
+  }
+ ],
+ "health": [
+  {
+   "s": "D",
+   "m": "neutral",
+   "k": "dlg.health.01"
+  },
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.health.02"
+  }
+ ],
+ "abundanceG": [
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.abundanceG.01"
+  }
+ ],
+ "oceanusG": [
+  {
+   "s": "G",
+   "m": "smirk",
+   "k": "dlg.oceanusG.01"
+  }
+ ],
+ "healthG": [
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.healthG.01"
+  }
+ ],
+ "three": [
+  {
+   "s": "D",
+   "m": "smile",
+   "k": "dlg.three.01"
+  },
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.three.02"
+  }
+ ],
+ "opened": [
+  {
+   "do": "item letter"
+  },
+  {
+   "s": "G",
+   "m": "serious",
+   "k": "dlg.opened.01"
+  },
+  {
+   "do": "letter"
+  },
+  {
+   "s": "D",
+   "m": "neutral",
+   "k": "dlg.opened.02"
+  },
+  {
+   "s": "G",
+   "m": "serious",
+   "k": "dlg.opened.03"
+  },
+  {
+   "s": "D",
+   "m": "serious",
+   "k": "dlg.opened.04"
+  },
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.opened.05"
+  },
+  {
+   "s": "D",
+   "m": "smirk",
+   "k": "dlg.opened.06"
+  },
+  {
+   "s": "G",
+   "m": "smirk",
+   "k": "dlg.opened.07"
+  }
+ ],
+ "whitlock": [
+  {
+   "s": "W",
+   "m": "laugh",
+   "k": "dlg.whitlock.01"
+  },
+  {
+   "s": "G",
+   "m": "smile",
+   "k": "dlg.whitlock.02"
+  },
+  {
+   "s": "W",
+   "m": "neutral",
+   "k": "dlg.whitlock.03"
+  },
+  {
+   "s": "W",
+   "m": "laugh",
+   "k": "dlg.whitlock.04"
+  },
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.whitlock.05"
+  },
+  {
+   "s": "D",
+   "m": "smirk",
+   "k": "dlg.whitlock.06"
+  }
+ ],
+ "livia": [
+  {
+   "s": "L",
+   "m": "neutral",
+   "k": "dlg.livia.01"
+  },
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.livia.02"
+  },
+  {
+   "s": "L",
+   "m": "smile",
+   "k": "dlg.livia.03"
+  },
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.livia.04"
+  },
+  {
+   "s": "L",
+   "m": "neutral",
+   "k": "dlg.livia.05"
+  },
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.livia.06"
+  },
+  {
+   "s": "L",
+   "m": "smile",
+   "k": "dlg.livia.07"
+  },
+  {
+   "s": "L",
+   "m": "neutral",
+   "k": "dlg.livia.08"
+  }
+ ],
+ "reader": [
+  {
+   "s": "G",
+   "m": "smile",
+   "k": "dlg.reader.01"
+  },
+  {
+   "s": "R",
+   "m": "neutral",
+   "k": "dlg.reader.02"
+  },
+  {
+   "s": "G",
+   "m": "smile",
+   "k": "dlg.reader.03"
+  },
+  {
+   "s": "R",
+   "m": "serious",
+   "k": "dlg.reader.04"
+  },
+  {
+   "s": "D",
+   "m": "smirk",
+   "k": "dlg.reader.05"
+  },
+  {
+   "s": "G",
+   "m": "serious",
+   "k": "dlg.reader.06"
+  },
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.reader.07"
+  }
+ ],
+ "wrongW": [
+  {
+   "s": "G",
+   "m": "serious",
+   "k": "dlg.wrongW.01"
+  },
+  {
+   "s": "W",
+   "m": "laugh",
+   "k": "dlg.wrongW.02"
+  },
+  {
+   "s": "D",
+   "m": "alarm",
+   "k": "dlg.wrongW.03"
+  },
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.wrongW.04"
+  }
+ ],
+ "wrongL": [
+  {
+   "s": "G",
+   "m": "serious",
+   "k": "dlg.wrongL.01"
+  },
+  {
+   "s": "L",
+   "m": "neutral",
+   "k": "dlg.wrongL.02"
+  },
+  {
+   "s": "D",
+   "m": "smile",
+   "k": "dlg.wrongL.03"
+  },
+  {
+   "s": "G",
+   "m": "serious",
+   "k": "dlg.wrongL.04"
+  }
+ ],
+ "right": [
+  {
+   "s": "G",
+   "m": "serious",
+   "k": "dlg.right.01"
+  },
+  {
+   "s": "D",
+   "m": "smile",
+   "k": "dlg.right.02"
+  },
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.right.03"
+  },
+  {
+   "s": "D",
+   "m": "neutral",
+   "k": "dlg.right.04"
+  },
+  {
+   "s": "G",
+   "m": "smirk",
+   "k": "dlg.right.05"
+  }
+ ],
+ "distract1": [
+  {
+   "s": "D",
+   "m": "laugh",
+   "k": "dlg.distract1.01"
+  }
+ ],
+ "distract2": [
+  {
+   "s": "D",
+   "m": "laugh",
+   "k": "dlg.distract2.01"
+  }
+ ],
+ "spotted1": [
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.spotted1.01"
+  },
+  {
+   "s": "D",
+   "m": "smirk",
+   "k": "dlg.spotted1.02"
+  }
+ ],
+ "spotted2": [
+  {
+   "s": "G",
+   "m": "serious",
+   "k": "dlg.spotted2.01"
+  },
+  {
+   "s": "D",
+   "m": "smile",
+   "k": "dlg.spotted2.02"
+  }
+ ],
+ "lifted": [
+  {
+   "s": "G",
+   "m": "smile",
+   "k": "dlg.lifted.01"
+  },
+  {
+   "do": "item key"
+  },
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.lifted.02"
+  },
+  {
+   "s": "D",
+   "m": "alarm",
+   "k": "dlg.lifted.03"
+  },
+  {
+   "s": "G",
+   "m": "smirk",
+   "k": "dlg.lifted.04"
+  },
+  {
+   "do": "item phone"
+  },
+  {
+   "s": "G",
+   "m": "serious",
+   "k": "dlg.lifted.05"
+  },
+  {
+   "s": "D",
+   "m": "neutral",
+   "k": "dlg.lifted.06"
+  },
+  {
+   "s": "G",
+   "m": "alarm",
+   "k": "dlg.lifted.07"
+  },
+  {
+   "do": "ambush"
+  },
+  {
+   "s": "G",
+   "m": "serious",
+   "k": "dlg.lifted.08"
+  },
+  {
+   "s": "D",
+   "m": "neutral",
+   "k": "dlg.lifted.09"
+  },
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.lifted.10"
+  },
+  {
+   "s": "D",
+   "m": "smirk",
+   "k": "dlg.lifted.11"
+  },
+  {
+   "s": "G",
+   "m": "serious",
+   "k": "dlg.lifted.12"
+  }
+ ],
+ "flash": [
+  {
+   "s": "D",
+   "m": "smile",
+   "k": "dlg.flash.01"
+  },
+  {
+   "s": "W",
+   "m": "laugh",
+   "k": "dlg.flash.02"
+  }
+ ],
+ "tray": [
+  {
+   "s": "D",
+   "m": "smile",
+   "k": "dlg.tray.01"
+  },
+  {
+   "s": "N",
+   "m": "laugh",
+   "k": "dlg.tray.02"
+  }
+ ],
+ "caught1": [
+  {
+   "s": "D",
+   "m": "smile",
+   "k": "dlg.caught1.01"
+  },
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.caught1.02"
+  }
+ ],
+ "caught2": [
+  {
+   "s": "G",
+   "m": "serious",
+   "k": "dlg.caught2.01"
+  },
+  {
+   "s": "D",
+   "m": "neutral",
+   "k": "dlg.caught2.02"
+  }
+ ],
+ "car": [
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.car.01"
+  },
+  {
+   "s": "D",
+   "m": "neutral",
+   "k": "dlg.car.02"
+  },
+  {
+   "s": "G",
+   "m": "serious",
+   "k": "dlg.car.03"
+  },
+  {
+   "s": "D",
+   "m": "smirk",
+   "k": "dlg.car.04"
+  },
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.car.05"
+  },
+  {
+   "s": "D",
+   "m": "neutral",
+   "k": "dlg.car.06"
+  }
+ ],
+ "terrace": [
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.terrace.01"
+  },
+  {
+   "s": "D",
+   "m": "smile",
+   "k": "dlg.terrace.02"
+  },
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.terrace.03"
+  },
+  {
+   "s": "D",
+   "m": "neutral",
+   "k": "dlg.terrace.04"
+  },
+  {
+   "s": "G",
+   "m": "smirk",
+   "k": "dlg.terrace.05"
+  },
+  {
+   "s": "D",
+   "m": "smile",
+   "k": "dlg.terrace.06"
+  },
+  {
+   "s": "G",
+   "m": "smile",
+   "k": "dlg.terrace.07"
+  },
+  {
+   "s": "D",
+   "m": "soft",
+   "k": "dlg.terrace.08"
+  },
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.terrace.09"
+  },
+  {
+   "s": "D",
+   "m": "neutral",
+   "k": "dlg.terrace.10"
+  },
+  {
+   "s": "G",
+   "m": "smirk",
+   "k": "dlg.terrace.11"
+  },
+  {
+   "s": "D",
+   "m": "smile",
+   "k": "dlg.terrace.12"
+  },
+  {
+   "choice": [
+    {
+     "k": "dlg.terrace.13",
+     "rel": 2,
+     "flag": "asked",
+     "then": [
+      {
+       "s": "G",
+       "m": "soft",
+       "k": "dlg.terrace.14"
+      },
+      {
+       "s": "D",
+       "m": "soft",
+       "k": "dlg.terrace.15"
+      },
+      {
+       "s": "G",
+       "m": "smile",
+       "k": "dlg.terrace.16"
+      }
+     ]
+    },
+    {
+     "k": "dlg.terrace.17",
+     "rel": 1,
+     "flag": "thanked",
+     "then": [
+      {
+       "s": "G",
+       "m": "soft",
+       "k": "dlg.terrace.18"
+      },
+      {
+       "s": "D",
+       "m": "soft",
+       "k": "dlg.terrace.19"
+      }
+     ]
+    },
+    {
+     "k": "dlg.terrace.20",
+     "rel": 1,
+     "flag": "view",
+     "then": [
+      {
+       "s": "G",
+       "m": "smile",
+       "k": "dlg.terrace.21"
+      },
+      {
+       "s": "D",
+       "m": "soft",
+       "k": "dlg.terrace.22"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "do": "beat"
+  },
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.terrace.23"
+  },
+  {
+   "s": "D",
+   "m": "smile",
+   "k": "dlg.terrace.24"
+  },
+  {
+   "s": "G",
+   "m": "serious",
+   "k": "dlg.terrace.25"
+  },
+  {
+   "s": "D",
+   "m": "neutral",
+   "k": "dlg.terrace.26"
+  },
+  {
+   "s": "G",
+   "m": "serious",
+   "k": "dlg.terrace.27"
+  },
+  {
+   "s": "D",
+   "m": "alarm",
+   "k": "dlg.terrace.28"
+  },
+  {
+   "do": "phone"
+  },
+  {
+   "s": "C",
+   "m": "neutral",
+   "k": "dlg.terrace.29"
+  },
+  {
+   "choice": [
+    {
+     "k": "dlg.terrace.30",
+     "rel": 0,
+     "flag": "lied",
+     "then": [
+      {
+       "s": "C",
+       "m": "neutral",
+       "k": "dlg.terrace.31"
+      },
+      {
+       "s": "G",
+       "m": "smirk",
+       "k": "dlg.terrace.32"
+      },
+      {
+       "s": "D",
+       "m": "soft",
+       "k": "dlg.terrace.33"
+      }
+     ]
+    },
+    {
+     "k": "dlg.terrace.34",
+     "rel": 0,
+     "flag": "told",
+     "then": [
+      {
+       "s": "C",
+       "m": "serious",
+       "k": "dlg.terrace.35"
+      },
+      {
+       "s": "G",
+       "m": "serious",
+       "k": "dlg.terrace.36"
+      },
+      {
+       "s": "D",
+       "m": "neutral",
+       "k": "dlg.terrace.37"
+      },
+      {
+       "s": "G",
+       "m": "smirk",
+       "k": "dlg.terrace.38"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "do": "hangup"
+  },
+  {
+   "s": "D",
+   "m": "neutral",
+   "k": "dlg.terrace.39"
+  },
+  {
+   "s": "G",
+   "m": "smile",
+   "k": "dlg.terrace.40"
+  },
+  {
+   "s": "D",
+   "m": "smirk",
+   "k": "dlg.terrace.41"
+  },
+  {
+   "s": "G",
+   "m": "soft",
+   "k": "dlg.terrace.42"
+  }
+ ],
+ "coin": [
+  {
+   "s": "D",
+   "m": "smile",
+   "k": "dlg.coin.01"
+  },
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.coin.02"
+  },
+  {
+   "s": "D",
+   "m": "neutral",
+   "k": "dlg.coin.03"
+  },
+  {
+   "choice": [
+    {
+     "k": "dlg.coin.04",
+     "rel": 1,
+     "flag": "coin1",
+     "then": [
+      {
+       "s": "G",
+       "m": "smile",
+       "k": "dlg.coin.05"
+      }
+     ]
+    },
+    {
+     "k": "dlg.coin.06",
+     "rel": 2,
+     "flag": "coin2",
+     "then": [
+      {
+       "s": "G",
+       "m": "smirk",
+       "k": "dlg.coin.07"
+      },
+      {
+       "s": "D",
+       "m": "smile",
+       "k": "dlg.coin.08"
+      },
+      {
+       "s": "G",
+       "m": "soft",
+       "k": "dlg.coin.09"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "chat1": [
+  {
+   "s": "D",
+   "m": "smile",
+   "k": "dlg.chat1.01"
+  },
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.chat1.02"
+  },
+  {
+   "s": "D",
+   "m": "neutral",
+   "k": "dlg.chat1.03"
+  },
+  {
+   "s": "G",
+   "m": "smile",
+   "k": "dlg.chat1.04"
+  }
+ ],
+ "chat2": [
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.chat2.01"
+  },
+  {
+   "s": "D",
+   "m": "neutral",
+   "k": "dlg.chat2.02"
+  },
+  {
+   "s": "G",
+   "m": "smirk",
+   "k": "dlg.chat2.03"
+  }
+ ],
+ "chat3": [
+  {
+   "s": "G",
+   "m": "smile",
+   "k": "dlg.chat3.01"
+  },
+  {
+   "s": "D",
+   "m": "neutral",
+   "k": "dlg.chat3.02"
+  },
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.chat3.03"
+  },
+  {
+   "s": "D",
+   "m": "smile",
+   "k": "dlg.chat3.04"
+  }
+ ],
+ "chat4": [
+  {
+   "s": "D",
+   "m": "soft",
+   "k": "dlg.chat4.01"
+  },
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.chat4.02"
+  },
+  {
+   "s": "D",
+   "m": "soft",
+   "k": "dlg.chat4.03"
+  },
+  {
+   "s": "G",
+   "m": "soft",
+   "k": "dlg.chat4.04"
+  }
+ ],
+ "n_inscription": [
+  {
+   "s": "D",
+   "m": "neutral",
+   "k": "dlg.n_inscription.01"
+  },
+  {
+   "s": "G",
+   "m": "smirk",
+   "k": "dlg.n_inscription.02"
+  }
+ ],
+ "n_aqueduct": [
+  {
+   "s": "D",
+   "m": "neutral",
+   "k": "dlg.n_aqueduct.01"
+  },
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.n_aqueduct.02"
+  }
+ ],
+ "n_coins": [
+  {
+   "s": "G",
+   "m": "neutral",
+   "k": "dlg.n_coins.01"
+  },
+  {
+   "s": "D",
+   "m": "neutral",
+   "k": "dlg.n_coins.02"
+  },
+  {
+   "s": "G",
+   "m": "smile",
+   "k": "dlg.n_coins.03"
+  }
+ ],
+ "n_cobbles": [
+  {
+   "s": "D",
+   "m": "neutral",
+   "k": "dlg.n_cobbles.01"
+  },
+  {
+   "s": "G",
+   "m": "smirk",
+   "k": "dlg.n_cobbles.02"
+  }
+ ],
+ "n_reliefs": [
+  {
+   "s": "D",
+   "m": "neutral",
+   "k": "dlg.n_reliefs.01"
+  },
+  {
+   "s": "G",
+   "m": "smile",
+   "k": "dlg.n_reliefs.02"
+  }
+ ]
+}

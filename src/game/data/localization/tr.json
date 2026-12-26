@@ -1,0 +1,633 @@
+{
+ "ui": {
+  "newGame": "Yeni oyun",
+  "continue": "Devam et",
+  "missions": "Görevler",
+  "settings": "Ayarlar",
+  "credits": "Emeği geçenler",
+  "back": "Geri",
+  "close": "Kapat",
+  "language": "Dil",
+  "subtitle": "Ebedi Görev",
+  "tagline": "İki ajan. Bir sır. Unutulmaz bir macera.",
+  "tagline2": "Bazı görevler tarihi değiştirir. Bazılarıysa her şeyi.",
+  "tapStart": "Başlamak için dokun",
+  "loading": "Yükleniyor",
+  "loadError": "Oyunun bir kısmı yüklenemedi. Bağlantını kontrol edip tekrar dene.",
+  "retry": "Tekrar dene",
+  "resume": "Devam et",
+  "paused": "Duraklatıldı",
+  "objectives": "Hedefler",
+  "inventory": "Envanter",
+  "saveGame": "Oyunu kaydet",
+  "saved": "Oyun kaydedildi",
+  "saveFail": "Bu tarayıcı oyunun kaydedilmesine izin vermiyor.",
+  "toMenu": "Ana menüye dön",
+  "overwrite": "Baştan başlansın mı? Kayıtlı oyunun üzerine yazılacak.",
+  "overwriteYes": "Baştan başla",
+  "cancel": "Vazgeç",
+  "badSave": "Kayıtlı oyun bozulmuş ve okunamadı. Ayarların yerinde duruyor.",
+  "master": "Ana ses",
+  "music": "Müzik",
+  "sfx": "Ses efektleri",
+  "mute": "Tüm sesleri kapat",
+  "textSpeed": "Yazı hızı",
+  "slow": "Yavaş",
+  "normal": "Normal",
+  "instant": "Anında",
+  "reduceMotion": "Hareketi azalt",
+  "fullscreen": "Tam ekran",
+  "fsUnavailable": "iPhone'da tam ekran oynamak için Paylaş menüsünden oyunu Ana Ekran'a ekle.",
+  "on": "Açık",
+  "off": "Kapalı",
+  "skip": "Geç",
+  "next": "İleri",
+  "switchTo": "{name} ile oyna",
+  "run": "Koş",
+  "sneak": "Sessiz",
+  "distract": "Dikkat dağıt",
+  "pause": "Duraklat",
+  "main": "Ana hedef",
+  "secondary": "Yan hedefler",
+  "empty": "Henüz bir şey yok.",
+  "items": "Eşyalar",
+  "notes": "Saha notları",
+  "dossiers": "Dosyalar",
+  "achievements": "Başarımlar",
+  "locked": "Geliştiriliyor",
+  "play": "Oyna",
+  "replay": "Tekrar oyna",
+  "completed": "Tamamlandı",
+  "chapter": "Bölüm {n}",
+  "hint": "İpucu",
+  "rotateHint": "En iyi görünüm için telefonunu yan çevir.",
+  "updateReady": "Yeni bir sürüm hazır.",
+  "updateNow": "Güncelle",
+  "later": "Sonra"
+ },
+ "hud": {
+  "move": "Ekranın sol tarafıyla hareket et ya da gitmek istediğin yere dokun.",
+  "moveKeys": "WASD ya da ok tuşlarıyla hareket et veya gitmek istediğin yere tıkla. Koşmak için Shift'e basılı tut.",
+  "switchTip": "Artık Diego ile Gözde arasında geçiş yapabilirsin. Her biri farklı şeyleri fark eder.",
+  "needDiego": "Antik sembolleri Diego bilir. Ona geçip tekrar bak.",
+  "needGozde": "İnsanları okuyan Gözde'dir. Ona geç.",
+  "tailTip": "Görüş alanına girme. Arkasından sessizce yaklaşıp anahtarı al. Diego iki kez dikkatini dağıtabilir.",
+  "escapeTip": "Trattoria'nın ilerisindeki kemere ulaş. Seni görürlerse koş. Meydandaki dostların yardım edebilir.",
+  "newItem": "Yeni eşya: {name}",
+  "newNote": "Saha notu {n}/{t}: {name}",
+  "newAch": "Başarım: {name}",
+  "newObj": "Yeni hedef",
+  "spotted": "Seni gördü",
+  "caught": "Yakalandınız",
+  "tryAgain": "Son güvenli andan devam ediliyor.",
+  "suspicion": "Şüphe",
+  "symbol": "Sembol bulundu: {name}",
+  "distLeft": "Kalan dikkat dağıtma: {n}",
+  "closer": "bağ"
+ },
+ "act": {
+  "talk": "Konuş",
+  "examine": "İncele",
+  "read": "Oku",
+  "take": "Anahtarı al",
+  "coin": "Para at",
+  "open": "Diski aç",
+  "observe": "Gözlemle",
+  "accuse": "Gözcüyü belirle",
+  "photo": "Fotoğraf iste",
+  "drinks": "Bir tur içki söyle",
+  "leave": "Arabaya git",
+  "chat": "Sohbet et"
+ },
+ "spk": {
+  "D": "Diego",
+  "G": "Gözde",
+  "C": "Direktör Conti",
+  "N": "Nando",
+  "W": "Bay Whitlock",
+  "L": "Livia",
+  "R": "Gazeteli adam"
+ },
+ "chr": {
+  "D": {
+   "name": "Ajan D: Diego",
+   "role": "Arkeoloji, teknoloji ve doğaçlama. En çok da doğaçlama.",
+   "bio": "Artık var olmayan şehirlerin haritalarını okuyarak büyüdü. Bir sütunun yaşını bir bakışta söyler, hemen her şeyi onarır, diliyle hemen her kapıdan girer. Çıkması biraz daha uzun sürer."
+  },
+  "G": {
+   "name": "Ajan G: Gözde",
+   "role": "Sızma, strateji ve gözlem. Sabır mı? Makul ölçüde.",
+   "bio": "Çıkışı, kamerayı ve yalancıyı, başkaları daha vestiyeri bulamadan fark eder. Her planının arkasında bir ikincisi vardır. Üçüncüsü genellikle Diego yüzündendir."
+  }
+ },
+ "intro": {
+  "place": "Roma, saat 02.14",
+  "l1": "Bu şehir on dokuz yüzyıldır bir sır saklıyor.",
+  "l2": "Bir saat önce, onu bulan tek adam ortadan kayboldu.",
+  "trevi": "Trevi Çeşmesi",
+  "oppio": "Oppio Tepesi, saat 03.02"
+ },
+ "dlg": {
+  "meet": {
+   "01": "Geç kaldın, Ajan D.",
+   "02": "Beni özlemişsin, Ajan G.",
+   "03": "Gitmeyi düşünüyordum.",
+   "04": "Benimle dünyayı kurtarma fırsatını mı kaçıracaktın?",
+   "05": "Ne yazık ki bu, işimin bir parçası.",
+   "06": "Neler kaçırdım?",
+   "07": "Marcello Riva'yı, arşivcimizi. Saat ikide burada bana bir mesaj verecekti.",
+   "08": "Eee?",
+   "09": "Saat ikide telefonu çaldı. Şu çöp kutusunun içinde.",
+   "10": "İyi akşamlar, Ajan D. Aramıza katılmanız ne büyük incelik.",
+   "11": "Trafik vardı, Direktör Hanım.",
+   "12": "Yayaydınız.",
+   "13": "Yaya trafiği.",
+   "14": "Riva, Ordo adlı bir grubun izini sürüyordu. Özel para, kaçak kazılar, toprakla müze arasında yok olan eserler.",
+   "15": "Geçen hafta elinde kanıt olduğunu söyledi. İmparatorluk Kodeksi'ni arıyorlar.",
+   "16": "Kodeks bir efsane. Birinci sınıfta, sınav tarihlerinden hemen sonra anlatırlar.",
+   "17": "Birileri bir efsane için çok iyi para ödüyor. Riva'nın geride bıraktığı şeyi bulun. Bir de, Ajan D...",
+   "18": "Buyurun, Direktör Hanım?",
+   "19": "Araba bu sefer tek parça dönecek.",
+   "20": "Riva kaybolmadan önce bana tek bir cümle gönderdi: \"Berberin manzarasını kaybettiği yere bak.\"",
+   "21": "Bu ya bir ipucu ya da berbat bir saç tıraşı.",
+   "22": "Neyse ki teşkilatın en iyi gözlemcisiyleyim.",
+   "23": "Gecenin ikisinde iltifat. Devam et, dinliyorum.",
+   "24": "Bilmece olmasa daha çabuk bulurdum.",
+   "25": "Sen daha çabuk bir kahveci bulurdun.",
+   "26": "Buralarda eski hikâyeleri bilen biri vardır. Garsona sor. Garsonlar her şeyi duyar."
+  },
+  "waiter": {
+   "01": "Kapalıyız dostlar. Kahve makinesi uyuyor, karım da öyle.",
+   "02": "Tek bir soru. Berber manzarasını nerede kaybetti?",
+   "03": "Ha! Siz Kupa Ası'nı soruyorsunuz!",
+   "04": "Salvi çeşmeyi yaparken şu tarafta bir berberin dükkânı varmış. Adam her gün çıkıp söylenirmiş: Çok büyük. Çok beyaz. Çok fazla at var.",
+   "05": "Salvi de adamın penceresinin tam önüne kocaman bir taş vazo dikmiş. Ne çeşme kalmış ne eleştiri.",
+   "06": "Adamı engellemiş. Hem de traverten taşıyla.",
+   "07": "Sırf bir tartışmayı kazanmak için koca bir anıt. Diego, sakın heveslenme.",
+   "08": "Havuzun sağ ucunda. Ne tuhaf, bu gece bunu soran ikinci kişisiniz.",
+   "09": "İlki kimdi?",
+   "10": "Bir adam. Ne bahşiş verdi ne gülümsedi. Ayakkabıları da tertemiz yerimde vıcık vıcık ses çıkardı."
+  },
+  "waiter2": {
+   "01": "Taş vazo, dostlar. Çeşmenin sağ ucunda."
+  },
+  "waiter3": {
+   "01": "Hâlâ burada mısınız? Oturun o zaman. Makineyi uyandırırım ama karımı asla."
+  },
+  "ace": {
+   "01": "Kupa Ası. Salvi'nin en acımasız eleştirmenine cevabı.",
+   "02": "Kaidenin arkasına bir şey sıkışmış. Benim elim seninkinden küçük.",
+   "03": "Senin elin, benim doktoram. İşte ekip çalışması.",
+   "04": "Bronz bir disk. Üç halka, bir sürü küçük resim, pil de yok.",
+   "05": "Eski bronz, yeni vidalar. Riva bir kilit yapmış, üstüne de Roma yüzü geçirmiş.",
+   "06": "Bir de not var. \"Sarayı bir sayfa gibi oku, soldan sağa. Diski bir ev gibi oku, dıştan içe.\"",
+   "07": "Saray dediği, cephe. Üç büyük heykel var: solda, ortada ve sağda. Her birinin kendi sembolü var.",
+   "08": "O zaman git arkeologluğunu yap. Ben de burada sana inanıyormuş gibi durayım."
+  },
+  "abundance": {
+   "01": "Bereket. Elinde meyvelerle dolup taşan bir boynuz var. Su gelir, tarlalar yeşerir, Roma doyar.",
+   "02": "Yani ilk sembol öğle yemeği.",
+   "03": "Bereket boynuzu. Ama evet, öğle yemeği."
+  },
+  "oceanus": {
+   "01": "Okeanos, bütün suların efendisi. Arabası dev bir deniz kabuğu, onu da iki deniz atı çekiyor. Biri sakin, öteki öfkeli.",
+   "02": "Biri sakin, biri öfkeli. Tanıdık geldi.",
+   "03": "Ben hangisiyim?",
+   "04": "Sen deniz kabuğusun."
+  },
+  "health": {
+   "01": "Sağlık. Elindeki kâseden bir yılan içiyor, şifanın eski simgesi. Temiz su, Roma'nın gördüğü en iyi ilaçtı.",
+   "02": "Kadehinde yılan varsa sağlık demekmiş. Bana bir Romalıyla asla kadeh kaldırmamamı hatırlat."
+  },
+  "abundanceG": {
+   "01": "Elinde epey ağır bir boynuz olan bir hanım. Diego adını bilir. Yirmi dakika da anlatır."
+  },
+  "oceanusG": {
+   "01": "Sakallı, gömleksiz bir adam. O dikiliyor, atlar çalışıyor. Buna Diego bakmalı."
+  },
+  "healthG": {
+   "01": "Yılana su içiriyor. Saygı duyarım ama ne anlama geldiğini bilemem. Diego bilir."
+  },
+  "three": {
+   "01": "Boynuz, deniz kabuğu ve yılan. Soldan sağa, bir sayfa gibi.",
+   "02": "O hâlde aç bakalım, profesör."
+  },
+  "opened": {
+   "01": "Pirinç kâğıdı. Minicik bir el yazısı. Korkmuş.",
+   "02": "Islak ayakkabılar ve saklanan bir yüzük. Neredeyse adını vermiş.",
+   "03": "\"Geleceğimi bilen hiç kimseye güvenmeyin.\" Diego, bunu yalnızca teşkilat biliyordu.",
+   "04": "Önce adamı bulalım. O konuşmayı sonra yaparız.",
+   "05": "Bu kısım bende. Yakınımda dur ve zararsız görün.",
+   "06": "Ne kadar zararsız?",
+   "07": "Atlara bakmaya gelmiş biri kadar."
+  },
+  "whitlock": {
+   "01": "İyi akşamlar! Harold Whitlock, Leeds'ten. Fotoğraflarımın neden hep simsiyah çıktığını biliyor musunuz?",
+   "02": "Objektif kapağı, Bay Whitlock.",
+   "03": "Aman Tanrım. Bütün Floransa'yı böyle çektim.",
+   "04": "Ama flaş harika çalışıyor. Siena'da az kalsın bir rahibeyi kör ediyordum.",
+   "05": "Sağ elinde herkesin görebileceği bir okul yüzüğü. Ayakkabıları bembeyaz ve kupkuru.",
+   "06": "O ayakkabıların sahtesi olmaz."
+  },
+  "livia": {
+   "01": "Işığımı kesiyorsun, canım.",
+   "02": "Saat gecenin iki buçuğu.",
+   "03": "Çeşmenin önünde kimsenin durmadığı tek saat. Neredeyse kimsenin.",
+   "04": "Ayakkabılarınız sırılsıklam.",
+   "05": "Fırçalarımı havuzda yıkıyorum. Polise söyleme. Cezası kiramdan yüksek.",
+   "06": "Yüzük de takmıyorsunuz.",
+   "07": "Yüzükleri, kocalarla aynı yıl bıraktım.",
+   "08": "İnsanları izlemeyi seviyorsan gazete büfesinin yanındakini izle. Bir saattir tek sayfa çevirmedi."
+  },
+  "reader": {
+   "01": "Affedersiniz. Saatiniz var mı?",
+   "02": "Hayır.",
+   "03": "Gazetede güzel bir şey var mı?",
+   "04": "Hayır.",
+   "05": "Ne kadar da cana yakın.",
+   "06": "O gazete dünün gazetesi. Ilık bir gecede deri eldiven takmış, sağdakinin altında da yuvarlak bir şey var.",
+   "07": "Üstelik kendi getirdiği su birikintisinin içinde duruyor."
+  },
+  "wrongW": {
+   "01": "Bay Whitlock, yüzüğünüzü görebilir miyim?",
+   "02": "Leeds, 81 mezunu! Okul marşını dinlemek ister misiniz?",
+   "03": "İstemeyiz.",
+   "04": "Ayakkabıları kuru, yüzüğü ortada. O değil."
+  },
+  "wrongL": {
+   "01": "Ellerinizi gösterir misiniz, lütfen?",
+   "02": "Boya, boya ve romatizma. Beni tutukluyor musun, yoksa bir şey mi alacaksın?",
+   "03": "Şu küçük olan ne kadar?",
+   "04": "Diego. Ayakkabılar ıslak ama eller çıplak. O değil."
+  },
+  "right": {
+   "01": "Gazeteli adam. Ayakkabıları ıslak, elini saklıyor.",
+   "02": "Gidip kendimi tanıtayım mı?",
+   "03": "Hayır. Bize olay değil, taşıdığı şey lazım. Bak, hareketlendi.",
+   "04": "Peki ben ne yapayım?",
+   "05": "Dikkat çekmekte üstüne yok, Diego. Bir kez olsun bilerek yap."
+  },
+  "distract1": {
+   "01": "Pardon! Eyfel Kulesi ne tarafta?"
+  },
+  "distract2": {
+   "01": "Beyefendi! Bu kadar parayı siz mi düşürdünüz?"
+  },
+  "spotted1": {
+   "01": "Beni gördü. Baştan alıyoruz.",
+   "02": "Çok inceydi."
+  },
+  "spotted2": {
+   "01": "Fazla yakın, fazla erken.",
+   "02": "Eyfel Kulesi numarası hâlâ duruyor."
+  },
+  "lifted": {
+   "01": "Aldım.",
+   "02": "Bir anahtar. Bir de telefon.",
+   "03": "Telefonunu da mı aldın?",
+   "04": "İki cebi vardı.",
+   "05": "Bir mesaj var. \"Disk onlarda. Meydanı kapatın.\"",
+   "06": "Ne zaman gönderilmiş?",
+   "07": "Şimdi.",
+   "08": "Üç kişiler ve çeşme için gelmediler.",
+   "09": "Araba kemerin arkasında, karşı tarafta.",
+   "10": "Daha yakına park edemedin mi?",
+   "11": "Dramatik bir şekilde park ettim.",
+   "12": "O zaman önden git. Sessizce."
+  },
+  "flash": {
+   "01": "Bay Whitlock! Şu beyleri çekin. Çok ünlüler.",
+   "02": "Sahi mi? Gülümseyin beyler!"
+  },
+  "tray": {
+   "01": "Nando! Uzun paltolu beylere benden içki!",
+   "02": "Bu saatte mi? İyi akşamlar beyler, şunu kim istemiş... Eyvah. Eyvah!"
+  },
+  "caught1": {
+   "01": "Beyler. Patron hanginiz?",
+   "02": "Bu hiçbir zaman işe yaramadı."
+  },
+  "caught2": {
+   "01": "Bir dahaki sefere direğin etrafından dolaşıyoruz. Direğe doğru değil.",
+   "02": "Birden karşıma çıktı."
+  },
+  "car": {
+   "01": "Diego, arabaya ne oldu?",
+   "02": "Zorlu bir pazarlıktı.",
+   "03": "Çarpmışsın.",
+   "04": "Pazarlık çıkmaza girdi.",
+   "05": "Kiminle?",
+   "06": "Bir sütunla. Geri adım atmadı."
+  },
+  "terrace": {
+   "01": "Kimse peşimizden gelmedi.",
+   "02": "Altı kere kontrol ettin.",
+   "03": "Yedi.",
+   "04": "Aşağıda iyiydin.",
+   "05": "Aşağıda mükemmeldim. Sen de gürültücüydün.",
+   "06": "Bilerek.",
+   "07": "Meslek hayatında ilk kez.",
+   "08": "Bana güveniyor musun?",
+   "09": "Mesleki açıdan mı?",
+   "10": "Tabii ki.",
+   "11": "Zerre kadar.",
+   "12": "İçim rahatladı.",
+   "13": "Peki iş dışında?",
+   "14": "Bunu peşimizde kimse yokken sor.",
+   "15": "Şu an peşimizde kimse yok.",
+   "16": "Demek ki bir kez olsun, Diego, tam zamanında geldin.",
+   "17": "Bu gece için teşekkür ederim. Ciddiyim.",
+   "18": "Seni yakalasalardı geri dönerdim.",
+   "19": "Biliyorum. O yüzden o kadar hızlı koştum.",
+   "20": "En azından manzara güzel.",
+   "21": "Manzaraya bakmıyorsun ki.",
+   "22": "Hayır.",
+   "23": "Şu anahtara bak. Üstünde yarısı batmış küçük bir tekne var.",
+   "24": "Bu Barcaccia, İspanyol Merdivenleri'nin dibindeki çeşme. Riva'nın sıradaki durağı orasıymış.",
+   "25": "Bir şey daha var. Meydanı kapattıran mesaj. Numaranın izini sürdüm.",
+   "26": "Eee?",
+   "27": "Bizim santralimizden gönderilmiş.",
+   "28": "Teşkilattan.",
+   "29": "Ajanlar. Rapor verin. Bir şey bulabildiniz mi?",
+   "30": "Hiçbir şey, Direktör Hanım. Sonu çıkmaz.",
+   "31": "Yazık. Eve dönün. İkiniz de.",
+   "32": "Ne güzel yalan söylüyorsun.",
+   "33": "Öğretmenim iyiydi.",
+   "34": "Disk bizde, Direktör Hanım.",
+   "35": "Güzel. Diski getirin ve kimseyle konuşmayın.",
+   "36": "Şimdi peşine kimin düşeceğini göreceğiz.",
+   "37": "Plan bu muydu?",
+   "38": "Artık bu.",
+   "39": "Pekâlâ. İspanyol Merdivenleri mi?",
+   "40": "İspanyol Merdivenleri. Ben kullanıyorum.",
+   "41": "Baştan söyleyeyim, artık yalnızca sola dönüyor.",
+   "42": "O zaman uzun yoldan gideriz."
+  },
+  "coin": {
+   "01": "Bir madeni para, sağ elle sol omzunun üstünden. O zaman Roma'ya geri dönersin.",
+   "02": "Peki iki para?",
+   "03": "İki para atarsan burada âşık olursun. Üç para atarsan düğün var. Bozuklukları iyi saymakta fayda var.",
+   "04": "Bir para at",
+   "05": "Bir tane. Mantıklı. Ben de geri dönmek isterim.",
+   "06": "İki para at",
+   "07": "O iki taneydi.",
+   "08": "Öyle mi? Karanlık. Saymak zor.",
+   "09": "Ben çok iyi sayarım, Diego."
+  },
+  "chat1": {
+   "01": "Güzel atkı. Teşkilat mı verdi?",
+   "02": "Hem ip, hem askı, hem kılık değiştirme malzemesi.",
+   "03": "Bir de kırmızı.",
+   "04": "Bir de kırmızı."
+  },
+  "chat2": {
+   "01": "Neden hep kravat takıyorsun?",
+   "02": "Biri beni çeşmeye atarsa davetliymişim gibi görünmek isterim.",
+   "03": "Bu gece tam sırası."
+  },
+  "chat3": {
+   "01": "On dokuz yaşında Napoli müzesine gizlice girdiğin doğru mu?",
+   "02": "Kapandığında içerideydim. Çıkmadım, o kadar.",
+   "03": "Üç gün boyunca mı?",
+   "04": "Okuyacak çok şey vardı."
+  },
+  "chat4": {
+   "01": "Bu gece bir şeyler ters giderse...",
+   "02": "Gitmeyecek.",
+   "03": "Ya giderse?",
+   "04": "O zaman sana çok kızarım, sonra gelip seni alırım. Bu sırayla."
+  },
+  "n_inscription": {
+   "01": "Papa XII. Clemens 1735'te imzasını atmış. Çeşme ancak 1762'de bitmiş. Ustalar işte.",
+   "02": "Adını yirmi yedi yıl erken yazdırmış. Özgüvene bak."
+  },
+  "n_aqueduct": {
+   "01": "Bu su hâlâ Aqua Virgo'dan geliyor. Agrippa onu MÖ 19'da açmış. İki bin yıl geçmiş, hâlâ çalışıyor.",
+   "02": "Şehrin altından geçen bir tünel. Gözetlenen bir meydana görünmeden işte böyle girilir."
+  },
+  "n_coins": {
+   "01": "Orada ne kadar para vardır?",
+   "02": "Yılda bir milyon avrodan fazla. Toplayıp hayır işlerine veriyorlar.",
+   "03": "Roma'da gerçekleşeceği kesin olan tek dilekler."
+  },
+  "n_cobbles": {
+   "01": "Sampietrini. Volkanik taştan küçük bloklar, hepsi tek tek elle döşenmiş.",
+   "02": "Bunları seçen kişi hayatında topuklu giymemiş."
+  },
+  "n_reliefs": {
+   "01": "Üstündeki kabartmayı görüyor musun? Bir kız, susamış askerlere pınarın yerini gösteriyor. Su kemeri adını ondan almış: Virgo, yani genç kız.",
+   "02": "Koca ordu yolunu kaybediyor, gözü açık bir kız onları kurtarıyor. Hiçbir şey değişmemiş."
+  }
+ },
+ "note": {
+  "inscription": {
+   "t": "Papa'nın imzası",
+   "b": "Yazıt, çeşmenin tasarımı için Nicola Salvi'yi seçen XII. Clemens'i anar. Çalışmalar 1732'de başladı ve 1762'de, ikisi de öldükten sonra bitti."
+  },
+  "aqueduct": {
+   "t": "Hiç durmayan su kemeri",
+   "b": "Aqua Virgo'yu MÖ 19'da Marcus Agrippa tamamladı. Büyük bölümü yer altından geçer ve birkaç kez onarılmıştır. Trevi Çeşmesi'ni hâlâ o besler."
+  },
+  "coins": {
+   "t": "Bir milyon dilek",
+   "b": "Ziyaretçiler her yıl bir milyon avrodan fazla para atar. Paralar düzenli olarak toplanır ve yardım kuruluşu Caritas'a verilir."
+  },
+  "cobbles": {
+   "t": "Sampietrini",
+   "b": "Roma'nın küçük parke taşları koyu volkanik kayadan kesilir. Adlarını, 18. yüzyılda kullanıldıkları Aziz Petrus Meydanı'ndan alırlar."
+  },
+  "reliefs": {
+   "t": "Suyu bulan kız",
+   "b": "Sağdaki kabartma, Romalı askerleri pınara götüren kızın efsanesini anlatır. Soldakinde Agrippa su kemerini onaylar."
+  }
+ },
+ "item": {
+  "disc": {
+   "t": "Bronz disk",
+   "b": "Modern bir kilidin çevresinde Roma sembolleriyle dolu üç halka. Bir halkayı çevirince içerideki halka da döner."
+  },
+  "note": {
+   "t": "Riva'nın notu",
+   "b": "\"Sarayı bir sayfa gibi oku, soldan sağa. Diski bir ev gibi oku, dıştan içe.\""
+  },
+  "letter": {
+   "t": "Pirinç kâğıdına mektup",
+   "b": "Bunu okuyorsanız buluşmamıza yetişemedim demektir. Ordo'nun bu gece meydanda bir gözcüsü var ve bulduğum şeyin anahtarını o taşıyor. Eski su kemerinden çıktı, bu yüzden ayakkabıları hâlâ ıslak. Sağ elindeki yüzüğü hep saklar. Geleceğimi bilen hiç kimseye güvenmeyin. M. R."
+  },
+  "key": {
+   "t": "Demir anahtar",
+   "b": "Ordo'nun gözcüsünden alındı. Üzerinde yarısı batmış bir tekne kazılı."
+  },
+  "phone": {
+   "t": "Gözcünün telefonu",
+   "b": "Tek mesaj: \"Disk onlarda. Meydanı kapatın.\""
+  }
+ },
+ "sym": {
+  "horn": "Bereket boynuzu",
+  "shell": "Deniz kabuğu",
+  "serpent": "Yılan ve kâse",
+  "trident": "Üç dişli mızrak",
+  "laurel": "Defne",
+  "column": "Sütun",
+  "sun": "Güneş",
+  "eye": "Göz"
+ },
+ "puz": {
+  "title": "Riva'nın diski",
+  "help": "Her halkayı çevirip bir sembolü okun altına getir. Her halka, içindeki halkayı da döndürür.",
+  "outer": "Dış halka",
+  "middle": "Orta halka",
+  "inner": "İç halka",
+  "left": "Sola çevir",
+  "right": "Sağa çevir",
+  "h1": "Saray soldan sağa okunur: Bereket, Okeanos, Sağlık.",
+  "h2": "Disk dıştan içe okunur: boynuz, deniz kabuğu, yılan.",
+  "h3": "Önce dış halkayı, sonra ortadakini, en son içtekini ayarla.",
+  "clues": "Bulduklarınız"
+ },
+ "ded": {
+  "title": "Gözcü kim?",
+  "help": "Riva iki ipucu bıraktı: ıslak ayakkabılar ve sağ elde saklanan bir yüzük.",
+  "shoes": "Ayakkabılar",
+  "hand": "Sağ el",
+  "W": {
+   "shoes": "Beyaz ve kuru",
+   "hand": "Okul yüzüğü, açıkta"
+  },
+  "L": {
+   "shoes": "Sırılsıklam",
+   "hand": "Çıplak, boya içinde"
+  },
+  "R": {
+   "shoes": "Kendi su birikintisinde",
+   "hand": "Eldivenli, altında yuvarlak bir şey"
+  },
+  "pick": "Suçla"
+ },
+ "m01": {
+  "title": "Ebedi Şehir",
+  "place": "Trevi Çeşmesi",
+  "desc": "Marcello Riva, bir mesajı teslim etmeden bir saat önce kayboldu. Sakladığı şeyi bulun ve onu kimin beklediğini öğrenin.",
+  "o": {
+   "arrive": "Çeşmenin yanında Ajan G ile buluş",
+   "search": "Berberin manzarasını kaybettiği yeri bul",
+   "symbols": "Cephedeki üç heykelin anlamını çöz ({n}/3)",
+   "disc": "Riva'nın diskini aç",
+   "identify": "Meydandaki insanları gözlemle ({n}/3)",
+   "accuse": "Gözcünün kim olduğuna karar ver",
+   "lift": "Gözcüden anahtarı al",
+   "escape": "Kemerden kaç",
+   "done": "Görev tamamlandı"
+  },
+  "s": {
+   "waiter": "Garsonun hikâyesini dinle",
+   "coin": "Çeşmeye para at",
+   "notes": "Beş saha notunu topla ({n}/5)",
+   "ghost": "Anahtarı görünmeden al",
+   "clean": "Yakalanmadan kaç"
+  }
+ },
+ "end": {
+  "title": "Görev tamamlandı",
+  "time": "Süre",
+  "rank": "Derece",
+  "r3": "Efsanevi",
+  "r2": "Üstün",
+  "r1": "Alışılmadık",
+  "bond": "Diego ve Gözde",
+  "b0": "Tamamen profesyonel",
+  "b1": "Ortak",
+  "b2": "Ortaktan öte",
+  "b3": "İnkâr edilemez",
+  "reward": "Ödül",
+  "rewardT": "Barcaccia'nın anahtarı",
+  "nextT": "Sıradaki: İspanyol Bağlantısı",
+  "nextB": "Piazza di Spagna. Anahtar bir şeyi açıyor ve teşkilattan biri bunun ne olduğunu biliyor.",
+  "tbc": "Devam edecek"
+ },
+ "ach": {
+  "city": {
+   "t": "Ebedi Şehir",
+   "b": "1. Bölümü tamamla."
+  },
+  "notes": {
+   "t": "Dipnotlar",
+   "b": "Meydandaki bütün saha notlarını topla."
+  },
+  "sharp": {
+   "t": "Keskin göz",
+   "b": "Gözcüyü ilk denemede bul."
+  },
+  "ghost": {
+   "t": "Orada kimse yok",
+   "b": "Anahtarı hiç görünmeden al."
+  },
+  "clean": {
+   "t": "Çizik bile yok",
+   "b": "Bir kez bile yakalanmadan kaç."
+  },
+  "coin": {
+   "t": "Bozuk para",
+   "b": "Trevi Çeşmesi'ne para at."
+  },
+  "talk": {
+   "t": "Kayıt dışı",
+   "b": "Dört özel sohbetin hepsini yap."
+  }
+ },
+ "ch": {
+  "1": {
+   "t": "Ebedi Şehir",
+   "p": "Fontana di Trevi"
+  },
+  "2": {
+   "t": "İspanyol Bağlantısı",
+   "p": "Piazza di Spagna"
+  },
+  "3": {
+   "t": "Kolezyum",
+   "p": "Colosseo"
+  },
+  "4": {
+   "t": "Roma Forumu",
+   "p": "Foro Romano"
+  },
+  "5": {
+   "t": "Kapitol Sırları",
+   "p": "Musei Capitolini"
+  },
+  "6": {
+   "t": "Pantheon",
+   "p": "Pantheon"
+  },
+  "7": {
+   "t": "Vatikan Dosyaları",
+   "p": "Città del Vaticano"
+  },
+  "8": {
+   "t": "Melekler ve Gölgeler",
+   "p": "Castel Sant'Angelo"
+  },
+  "9": {
+   "t": "Kayıp Hamamlar",
+   "p": "Terme di Caracalla"
+  },
+  "10": {
+   "t": "Son Keşif",
+   "p": "Ostia Antica"
+  }
+ },
+ "cred": {
+  "story": "Hikâye, tasarım ve kod",
+  "storyB": "Yapan: Diego, Claude ile birlikte",
+  "for": "Gözde için",
+  "art": "Görseller",
+  "artB": "Bütün binalar, figürler ve portreler özgündür ve bu oyun için yapılmıştır.",
+  "music": "Müzik ve ses",
+  "musicB": "Bu oyun için sentezlenmiş özgün müzik ve efektler.",
+  "tech": "Kullanılan araçlar",
+  "techB": "Phaser 3 (MIT), TypeScript, Vite ve Blender. Marcellus ve Jost yazı tipleri (SIL Open Font License).",
+  "note": "Diego, Gözde ve Ordo ajanları kurgu karakterlerdir. Çeşmenin tarihi ise gerçektir."
+ }
+}

@@ -1,0 +1,633 @@
+{
+ "ui": {
+  "newGame": "New game",
+  "continue": "Continue",
+  "missions": "Missions",
+  "settings": "Settings",
+  "credits": "Credits",
+  "back": "Back",
+  "close": "Close",
+  "language": "Language",
+  "subtitle": "The Eternal Mission",
+  "tagline": "Two agents. One secret. An unforgettable adventure.",
+  "tagline2": "Some missions change history. Others change everything.",
+  "tapStart": "Tap to begin",
+  "loading": "Loading",
+  "loadError": "Some of the game did not load. Check your connection and try again.",
+  "retry": "Try again",
+  "resume": "Resume",
+  "paused": "Paused",
+  "objectives": "Objectives",
+  "inventory": "Inventory",
+  "saveGame": "Save game",
+  "saved": "Game saved",
+  "saveFail": "This browser is not letting the game save.",
+  "toMenu": "Return to main menu",
+  "overwrite": "Start again? Your saved game will be replaced.",
+  "overwriteYes": "Start again",
+  "cancel": "Cancel",
+  "badSave": "The saved game was damaged and could not be read. Your settings are safe.",
+  "master": "Master volume",
+  "music": "Music",
+  "sfx": "Sound effects",
+  "mute": "Mute all sound",
+  "textSpeed": "Text speed",
+  "slow": "Slow",
+  "normal": "Normal",
+  "instant": "Instant",
+  "reduceMotion": "Reduce motion",
+  "fullscreen": "Full screen",
+  "fsUnavailable": "To play full screen on iPhone, add the game to your Home Screen from the Share menu.",
+  "on": "On",
+  "off": "Off",
+  "skip": "Skip",
+  "next": "Next",
+  "switchTo": "Switch to {name}",
+  "run": "Run",
+  "sneak": "Sneak",
+  "distract": "Distract",
+  "pause": "Pause",
+  "main": "Main objective",
+  "secondary": "Secondary objectives",
+  "empty": "Nothing here yet.",
+  "items": "Items",
+  "notes": "Field notes",
+  "dossiers": "Dossiers",
+  "achievements": "Achievements",
+  "locked": "In development",
+  "play": "Play",
+  "replay": "Play again",
+  "completed": "Completed",
+  "chapter": "Chapter {n}",
+  "hint": "Hint",
+  "rotateHint": "Turn your phone sideways for the best view.",
+  "updateReady": "A new version is ready.",
+  "updateNow": "Update",
+  "later": "Later"
+ },
+ "hud": {
+  "move": "Move with the left side of the screen, or tap where you want to go.",
+  "moveKeys": "Move with WASD or the arrow keys, or click where you want to go. Hold Shift to run.",
+  "switchTip": "You can now switch between Diego and Gözde. They notice different things.",
+  "needDiego": "Diego knows ancient symbols. Switch to him and look again.",
+  "needGozde": "Gözde is the one who reads people. Switch to her.",
+  "tailTip": "Stay out of his line of sight. Sneak up behind him and take the key. Diego can distract him twice.",
+  "escapeTip": "Reach the archway beside the trattoria. If they spot you, run. Friends in the piazza can help.",
+  "newItem": "New item: {name}",
+  "newNote": "Field note {n} of {t}: {name}",
+  "newAch": "Achievement: {name}",
+  "newObj": "New objective",
+  "spotted": "He saw you",
+  "caught": "They caught you",
+  "tryAgain": "Trying again from the last safe moment.",
+  "suspicion": "Suspicion",
+  "symbol": "Symbol found: {name}",
+  "distLeft": "Distractions left: {n}",
+  "closer": "bond"
+ },
+ "act": {
+  "talk": "Talk",
+  "examine": "Examine",
+  "read": "Read",
+  "take": "Take the key",
+  "coin": "Toss a coin",
+  "open": "Open the disc",
+  "observe": "Observe",
+  "accuse": "Name the watcher",
+  "photo": "Ask for a photo",
+  "drinks": "Order a round",
+  "leave": "Get to the car",
+  "chat": "Chat"
+ },
+ "spk": {
+  "D": "Diego",
+  "G": "Gözde",
+  "C": "Director Conti",
+  "N": "Nando",
+  "W": "Mr Whitlock",
+  "L": "Livia",
+  "R": "Man with a newspaper"
+ },
+ "chr": {
+  "D": {
+   "name": "Agent D: Diego",
+   "role": "Archaeology, technology and improvisation. Mostly improvisation.",
+   "bio": "He grew up reading maps of cities that no longer exist. He can date a column at a glance, repair almost anything and talk his way into almost anywhere. Talking his way out takes longer."
+  },
+  "G": {
+   "name": "Agent G: Gözde",
+   "role": "Infiltration, strategy and observation. Patience, within reason.",
+   "bio": "She notices the exit, the camera and the liar before anyone else has found the coat rack. Every plan of hers has a second plan behind it. The third one is usually about Diego."
+  }
+ },
+ "intro": {
+  "place": "Rome, 2:14 a.m.",
+  "l1": "For nineteen centuries this city has kept a secret.",
+  "l2": "An hour ago, the only man who had found it disappeared.",
+  "trevi": "Fontana di Trevi",
+  "oppio": "The Oppian Hill, 3:02 a.m."
+ },
+ "dlg": {
+  "meet": {
+   "01": "You're late, Agent D.",
+   "02": "You missed me, Agent G.",
+   "03": "I was considering leaving.",
+   "04": "And miss the opportunity to save the world with me?",
+   "05": "Unfortunately, that's part of my job.",
+   "06": "What did I miss?",
+   "07": "Marcello Riva, our archivist. He was going to hand me a message here at two o'clock.",
+   "08": "And?",
+   "09": "And at two o'clock his phone rang. Inside that rubbish bin.",
+   "10": "Good evening, Agent D. How kind of you to join us.",
+   "11": "Traffic, Director.",
+   "12": "You were on foot.",
+   "13": "Foot traffic.",
+   "14": "Riva was following a group called Ordo. Private money, illegal digs, artefacts that vanish between the ground and the museum.",
+   "15": "Last week he told me he had proof. They are looking for the Imperial Codex.",
+   "16": "The Codex is a legend. You hear about it in first year, right after the exam dates.",
+   "17": "Someone is paying very well for a legend. Find what Riva left behind. And, Agent D?",
+   "18": "Yes, Director?",
+   "19": "This time, the car comes back in one piece.",
+   "20": "Riva sent me one line before he vanished. \"Look where the barber lost his view.\"",
+   "21": "That's either a clue or a terrible haircut.",
+   "22": "Good thing I'm with the best observer in the agency.",
+   "23": "Flattery, at two in the morning. Go on.",
+   "24": "I'd find it faster without the riddle.",
+   "25": "You'd find a café faster.",
+   "26": "Somebody here must know the old stories. Try the waiter. Waiters hear everything."
+  },
+  "waiter": {
+   "01": "We're closed, my friends. The coffee machine is asleep, and so is my wife.",
+   "02": "Just one question. Where did the barber lose his view?",
+   "03": "Ha! You want the Ace of Cups!",
+   "04": "When Salvi was building the fountain, a barber had his shop on that side. Every day he came out to complain. Too big. Too white. Too many horses.",
+   "05": "So Salvi put a great stone vase right in front of his window. No more fountain, no more opinions.",
+   "06": "He blocked him. In travertine.",
+   "07": "A whole monument, just to win an argument. Diego, don't get ideas.",
+   "08": "It's at the right-hand end of the basin. Funny, you're the second to ask tonight.",
+   "09": "Who was the first?",
+   "10": "A man. No tip, no smile, and his shoes went squelch, squelch, all over my clean floor."
+  },
+  "waiter2": {
+   "01": "The stone vase, my friends. Right-hand end of the fountain."
+  },
+  "waiter3": {
+   "01": "Still here? Sit down, then. I'll wake the machine, but not my wife."
+  },
+  "ace": {
+   "01": "The Ace of Cups. Salvi's answer to his worst critic.",
+   "02": "There's something wedged behind the base. My hand is smaller than yours.",
+   "03": "Your hand, my doctorate. That's teamwork.",
+   "04": "A bronze disc. Three rings, a lot of little pictures and no battery.",
+   "05": "Old bronze, new screws. Riva built a lock and gave it a Roman face.",
+   "06": "And a note. \"Read the palace like a page, from left to right. Read the disc like a house, from the outside in.\"",
+   "07": "The palace is the façade. Three great statues: left, centre and right. Each one has its own symbol.",
+   "08": "Then go and be an archaeologist. I'll stand here and look as if I believe in you."
+  },
+  "abundance": {
+   "01": "Abundance. She holds a horn spilling over with fruit. Water arrives, the fields grow, Rome eats.",
+   "02": "So the first symbol is lunch.",
+   "03": "The horn of plenty. But yes, lunch."
+  },
+  "oceanus": {
+   "01": "Oceanus, lord of all the waters. His chariot is a giant shell pulled by two sea horses. One is calm, the other is furious.",
+   "02": "One calm, one furious. That sounds familiar.",
+   "03": "Which one am I?",
+   "04": "You're the shell."
+  },
+  "health": {
+   "01": "Health. A snake is drinking from her cup, the old sign of healing. Clean water was the best medicine Rome ever had.",
+   "02": "A snake in your glass means good health. Remind me never to drink a toast with a Roman."
+  },
+  "abundanceG": {
+   "01": "A lady with a very heavy horn. Diego would know her name. He'd tell me about it for twenty minutes."
+  },
+  "oceanusG": {
+   "01": "A man with a beard and no shirt, standing still while the horses do the work. This one needs Diego."
+  },
+  "healthG": {
+   "01": "She's giving a snake a drink. I respect that, but I can't read it. Diego can."
+  },
+  "three": {
+   "01": "A horn, a shell and a serpent. Left to right, like a page.",
+   "02": "Then open it, professor."
+  },
+  "opened": {
+   "01": "Rice paper. Tiny handwriting. He was frightened.",
+   "02": "Wet shoes and a hidden ring. That's practically a name.",
+   "03": "\"Trust nobody who knew I was coming.\" Diego, only the agency knew.",
+   "04": "Let's find the man first. Then we'll have that conversation.",
+   "05": "This part is mine. Stay close and look harmless.",
+   "06": "How harmless?",
+   "07": "Like a man who came to look at horses."
+  },
+  "whitlock": {
+   "01": "Good evening! Harold Whitlock, from Leeds. Do you know why all my photographs come out black?",
+   "02": "The lens cap, Mr Whitlock.",
+   "03": "Good heavens. I did the whole of Florence like that.",
+   "04": "The flash works beautifully, though. I nearly blinded a nun in Siena.",
+   "05": "A school ring on his right hand, for all to see. White shoes, perfectly dry.",
+   "06": "Nobody could fake those shoes."
+  },
+  "livia": {
+   "01": "You're standing in my light, dear.",
+   "02": "It's half past two in the morning.",
+   "03": "The only hour when nobody stands in front of the fountain. Almost nobody.",
+   "04": "Your shoes are soaked.",
+   "05": "I rinse my brushes in the basin. Don't tell the police. The fine is bigger than my rent.",
+   "06": "And no rings.",
+   "07": "I gave up rings the same year I gave up husbands.",
+   "08": "If you like watching people, watch the one by the newsstand. An hour, and he hasn't turned a page."
+  },
+  "reader": {
+   "01": "Excuse me. Do you have the time?",
+   "02": "No.",
+   "03": "Anything good in the paper?",
+   "04": "No.",
+   "05": "What a charmer.",
+   "06": "That's yesterday's paper. Leather gloves on a warm night, and something round under the right one.",
+   "07": "And he's standing in a puddle that he brought with him."
+  },
+  "wrongW": {
+   "01": "Mr Whitlock, may I see your ring?",
+   "02": "Leeds, class of '81! Would you like to hear the school song?",
+   "03": "We would not.",
+   "04": "Dry shoes, and a ring in plain sight. It isn't him."
+  },
+  "wrongL": {
+   "01": "Would you show me your hands, please?",
+   "02": "Paint, paint and arthritis. Are you arresting me or buying something?",
+   "03": "How much is the small one?",
+   "04": "Diego. Wet shoes, but bare hands. It isn't her."
+  },
+  "right": {
+   "01": "The man with the newspaper. Wet shoes, hidden hand.",
+   "02": "Shall I go over and introduce myself?",
+   "03": "No. We want what he's carrying, not a scene. Look, he's moving.",
+   "04": "And what do I do?",
+   "05": "You're wonderful at attracting attention, Diego. For once, do it on purpose."
+  },
+  "distract1": {
+   "01": "Excuse me! Which way is the Eiffel Tower?"
+  },
+  "distract2": {
+   "01": "Sir! Did you drop this enormous amount of money?"
+  },
+  "spotted1": {
+   "01": "He saw me. From the top.",
+   "02": "Very subtle."
+  },
+  "spotted2": {
+   "01": "Too close, too soon.",
+   "02": "I still have the Eiffel Tower."
+  },
+  "lifted": {
+   "01": "Got it.",
+   "02": "One key. And one phone.",
+   "03": "You took his phone as well?",
+   "04": "He had two pockets.",
+   "05": "There's a message. \"They have the disc. Close the piazza.\"",
+   "06": "Sent when?",
+   "07": "Now.",
+   "08": "Three of them, and they're not here for the fountain.",
+   "09": "The car is through the archway, on the far side.",
+   "10": "You couldn't park closer?",
+   "11": "I parked dramatically.",
+   "12": "Then lead the way. Quietly."
+  },
+  "flash": {
+   "01": "Mr Whitlock! Photograph those gentlemen. They're terribly famous.",
+   "02": "Are they really? Smile, lads!"
+  },
+  "tray": {
+   "01": "Nando! Drinks for the gentlemen in the long coats!",
+   "02": "At this hour? Good evening, gentlemen, who ordered the... oh. Oh, no."
+  },
+  "caught1": {
+   "01": "Gentlemen. Which of you is in charge?",
+   "02": "That has never worked."
+  },
+  "caught2": {
+   "01": "Next time, we go around the lamp. Not into it.",
+   "02": "It came out of nowhere."
+  },
+  "car": {
+   "01": "Diego, what happened to the car?",
+   "02": "It was a difficult negotiation.",
+   "03": "You crashed it.",
+   "04": "Negotiations broke down.",
+   "05": "With whom?",
+   "06": "A pillar. It wouldn't move."
+  },
+  "terrace": {
+   "01": "Nobody followed us.",
+   "02": "You've checked six times.",
+   "03": "Seven.",
+   "04": "You were good down there.",
+   "05": "I was excellent down there. You were loud.",
+   "06": "On purpose.",
+   "07": "For the first time in your career.",
+   "08": "Do you trust me?",
+   "09": "Professionally?",
+   "10": "Of course.",
+   "11": "Not even slightly.",
+   "12": "That's reassuring.",
+   "13": "And unprofessionally?",
+   "14": "Ask me when nobody is chasing us.",
+   "15": "Nobody is chasing us now.",
+   "16": "Then for once, Diego, you're right on time.",
+   "17": "Thank you for tonight. I mean it.",
+   "18": "If they'd caught you, I would have gone back.",
+   "19": "I know. That's why I ran so fast.",
+   "20": "At least the view is good.",
+   "21": "You're not looking at the view.",
+   "22": "No.",
+   "23": "Look at this key. There's a little boat on it, half sunk.",
+   "24": "That's the Barcaccia, the fountain at the foot of the Spanish Steps. That's where Riva was going next.",
+   "25": "There's something else. The message that closed the piazza. I traced the number.",
+   "26": "And?",
+   "27": "It came from our own switchboard.",
+   "28": "From the agency.",
+   "29": "Agents. Report. Did you find anything?",
+   "30": "Nothing, Director. A dead end.",
+   "31": "A pity. Come home. Both of you.",
+   "32": "You lie beautifully.",
+   "33": "I had a good teacher.",
+   "34": "We have the disc, Director.",
+   "35": "Good. Bring it in, and speak to nobody.",
+   "36": "Now we'll see who comes for it.",
+   "37": "Was that the plan?",
+   "38": "It is now.",
+   "39": "So. The Spanish Steps?",
+   "40": "The Spanish Steps. I'm driving.",
+   "41": "Fair warning. It only turns left now.",
+   "42": "Then we'll take the long way."
+  },
+  "coin": {
+   "01": "One coin, right hand, over the left shoulder, and you'll come back to Rome.",
+   "02": "And two coins?",
+   "03": "Two, and you fall in love here. Three, and there's a wedding. It pays to count your change.",
+   "04": "Toss one coin",
+   "05": "One. Sensible. I'd like to come back, too.",
+   "06": "Toss two coins",
+   "07": "That was two.",
+   "08": "Was it? It's dark. Hard to count.",
+   "09": "I count very well, Diego."
+  },
+  "chat1": {
+   "01": "Nice scarf. Is it standard issue?",
+   "02": "It's a rope, a sling and a disguise.",
+   "03": "And it's red.",
+   "04": "And it's red."
+  },
+  "chat2": {
+   "01": "Why do you always wear the tie?",
+   "02": "If someone throws me into a fountain, I want to look as if I'd been invited.",
+   "03": "Tonight is your chance."
+  },
+  "chat3": {
+   "01": "Is it true you broke into the Naples museum when you were nineteen?",
+   "02": "I was inside when it closed. I simply stayed.",
+   "03": "For three days?",
+   "04": "There was a lot to read."
+  },
+  "chat4": {
+   "01": "If tonight goes wrong...",
+   "02": "It won't.",
+   "03": "But if it does.",
+   "04": "Then I'll be furious with you, and I'll come and get you. In that order."
+  },
+  "n_inscription": {
+   "01": "Pope Clement XII signed it in 1735. The fountain wasn't finished until 1762. Builders, eh?",
+   "02": "He put his name on it twenty-seven years early. That's confidence."
+  },
+  "n_aqueduct": {
+   "01": "This water still comes from the Aqua Virgo. Agrippa opened it in 19 BC. Two thousand years, and it still works.",
+   "02": "A tunnel that runs under the whole city. That's how you get into a guarded piazza without being seen."
+  },
+  "n_coins": {
+   "01": "How much money is in there?",
+   "02": "More than a million euros a year. They collect it and give it to charity.",
+   "03": "The only wishes in Rome that are sure to come true."
+  },
+  "n_cobbles": {
+   "01": "Sampietrini. Little blocks of volcanic stone, each one laid by hand.",
+   "02": "Whoever chose them has never worn heels."
+  },
+  "n_reliefs": {
+   "01": "See the panel above her? A girl shows thirsty soldiers where the spring is. The aqueduct was named after her: Virgo, the maiden.",
+   "02": "An army gets lost, and a girl who was paying attention saves it. Nothing changes."
+  }
+ },
+ "note": {
+  "inscription": {
+   "t": "The Pope's signature",
+   "b": "The inscription honours Clement XII, who chose Nicola Salvi to design the fountain. Work began in 1732 and ended in 1762, after the deaths of both men."
+  },
+  "aqueduct": {
+   "t": "The aqueduct that never stopped",
+   "b": "The Aqua Virgo was completed by Marcus Agrippa in 19 BC. Most of it runs underground, and it was restored several times. It still feeds the Trevi Fountain."
+  },
+  "coins": {
+   "t": "A million wishes",
+   "b": "Visitors throw in more than a million euros a year. The coins are collected regularly and go to the Catholic charity Caritas."
+  },
+  "cobbles": {
+   "t": "Sampietrini",
+   "b": "Rome's small cobbles are cut from dark volcanic rock. They take their name from St Peter's Square, where they were used in the 18th century."
+  },
+  "reliefs": {
+   "t": "The girl who found the water",
+   "b": "The relief on the right shows the legend of a girl leading Roman soldiers to the spring. The one on the left shows Agrippa approving the aqueduct."
+  }
+ },
+ "item": {
+  "disc": {
+   "t": "Bronze disc",
+   "b": "Three rings of Roman symbols around a modern lock. Turning a ring also turns the next one in."
+  },
+  "note": {
+   "t": "Riva's note",
+   "b": "\"Read the palace like a page, from left to right. Read the disc like a house, from the outside in.\""
+  },
+  "letter": {
+   "t": "Letter on rice paper",
+   "b": "If you are reading this, I did not reach our meeting. Ordo has a watcher in the piazza tonight, and he carries the key to what I found. He came up through the old aqueduct, so his shoes are still wet. He always hides the ring on his right hand. Trust nobody who knew I was coming. M. R."
+  },
+  "key": {
+   "t": "Iron key",
+   "b": "Taken from Ordo's watcher. A half-sunk boat is engraved on it."
+  },
+  "phone": {
+   "t": "The watcher's phone",
+   "b": "One message: \"They have the disc. Close the piazza.\""
+  }
+ },
+ "sym": {
+  "horn": "Horn of plenty",
+  "shell": "Shell",
+  "serpent": "Serpent and cup",
+  "trident": "Trident",
+  "laurel": "Laurel",
+  "column": "Column",
+  "sun": "Sun",
+  "eye": "Eye"
+ },
+ "puz": {
+  "title": "Riva's disc",
+  "help": "Turn each ring to bring a symbol under the arrow. A ring also moves the one inside it.",
+  "outer": "Outer ring",
+  "middle": "Middle ring",
+  "inner": "Inner ring",
+  "left": "Turn left",
+  "right": "Turn right",
+  "h1": "The palace reads left to right: Abundance, Oceanus, Health.",
+  "h2": "The disc reads from the outside in: horn, shell, serpent.",
+  "h3": "Set the outer ring first, then the middle one, then the inner one.",
+  "clues": "What you have found"
+ },
+ "ded": {
+  "title": "Who is the watcher?",
+  "help": "Riva left two clues: wet shoes, and a ring hidden on the right hand.",
+  "shoes": "Shoes",
+  "hand": "Right hand",
+  "W": {
+   "shoes": "White and dry",
+   "hand": "School ring, in full view"
+  },
+  "L": {
+   "shoes": "Soaked",
+   "hand": "Bare, covered in paint"
+  },
+  "R": {
+   "shoes": "Standing in his own puddle",
+   "hand": "Gloved, with something round inside"
+  },
+  "pick": "Accuse"
+ },
+ "m01": {
+  "title": "The Eternal City",
+  "place": "Fontana di Trevi",
+  "desc": "Marcello Riva vanished an hour before he could hand over a message. Find what he hid, and find out who was waiting for him.",
+  "o": {
+   "arrive": "Meet Agent G by the fountain",
+   "search": "Find where the barber lost his view",
+   "symbols": "Read the three statues on the façade ({n}/3)",
+   "disc": "Open Riva's disc",
+   "identify": "Observe the people in the piazza ({n}/3)",
+   "accuse": "Decide who the watcher is",
+   "lift": "Take the key from the watcher",
+   "escape": "Escape through the archway",
+   "done": "Mission complete"
+  },
+  "s": {
+   "waiter": "Hear the waiter's story",
+   "coin": "Toss a coin into the fountain",
+   "notes": "Collect the five field notes ({n}/5)",
+   "ghost": "Take the key without being seen",
+   "clean": "Escape without being caught"
+  }
+ },
+ "end": {
+  "title": "Mission complete",
+  "time": "Time",
+  "rank": "Rating",
+  "r3": "Legendary",
+  "r2": "Outstanding",
+  "r1": "Unorthodox",
+  "bond": "Diego and Gözde",
+  "b0": "Strictly professional",
+  "b1": "Partners",
+  "b2": "More than partners",
+  "b3": "Undeniable",
+  "reward": "Reward",
+  "rewardT": "The key to the Barcaccia",
+  "nextT": "Next: The Spanish Connection",
+  "nextB": "Piazza di Spagna. The key fits something, and someone at the agency knows what.",
+  "tbc": "To be continued"
+ },
+ "ach": {
+  "city": {
+   "t": "The Eternal City",
+   "b": "Complete Chapter 1."
+  },
+  "notes": {
+   "t": "Footnotes",
+   "b": "Collect every field note in the piazza."
+  },
+  "sharp": {
+   "t": "Sharp eyes",
+   "b": "Name the watcher at the first attempt."
+  },
+  "ghost": {
+   "t": "Nobody there",
+   "b": "Take the key without being seen once."
+  },
+  "clean": {
+   "t": "Not a scratch",
+   "b": "Escape without being caught once."
+  },
+  "coin": {
+   "t": "Small change",
+   "b": "Toss a coin into the Trevi Fountain."
+  },
+  "talk": {
+   "t": "Off the record",
+   "b": "Have all four private chats."
+  }
+ },
+ "ch": {
+  "1": {
+   "t": "The Eternal City",
+   "p": "Fontana di Trevi"
+  },
+  "2": {
+   "t": "The Spanish Connection",
+   "p": "Piazza di Spagna"
+  },
+  "3": {
+   "t": "The Colosseum",
+   "p": "Colosseo"
+  },
+  "4": {
+   "t": "The Roman Forum",
+   "p": "Foro Romano"
+  },
+  "5": {
+   "t": "Capitoline Secrets",
+   "p": "Musei Capitolini"
+  },
+  "6": {
+   "t": "The Pantheon",
+   "p": "Pantheon"
+  },
+  "7": {
+   "t": "The Vatican Files",
+   "p": "Città del Vaticano"
+  },
+  "8": {
+   "t": "Angels and Shadows",
+   "p": "Castel Sant'Angelo"
+  },
+  "9": {
+   "t": "The Lost Baths",
+   "p": "Terme di Caracalla"
+  },
+  "10": {
+   "t": "The Final Discovery",
+   "p": "Ostia Antica"
+  }
+ },
+ "cred": {
+  "story": "Story, design and code",
+  "storyB": "Created by Diego, with Claude",
+  "for": "For Gözde",
+  "art": "Art",
+  "artB": "Every building, figure and portrait is original and was made for this game.",
+  "music": "Music and sound",
+  "musicB": "Original score and effects, synthesised for this game.",
+  "tech": "Made with",
+  "techB": "Phaser 3 (MIT), TypeScript, Vite and Blender. Marcellus and Jost typefaces (SIL Open Font License).",
+  "note": "Diego, Gözde and Ordo's agents are fictional characters. The history of the fountain is real."
+ }
+}
